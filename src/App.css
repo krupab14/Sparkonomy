@@ -1,0 +1,24 @@
+.container{
+    background-color: #E7CEE9;
+}
+.card-container {
+  width: 100%;
+  height: 100%; /* full height of parent */
+  background-color: #f9f9f9; /* light background */
+  padding: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px; /* spacing between cards */
+  border-top-left-radius: 46px;
+  border-top-right-radius: 46px;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  height: 100%;
+}
+.line{
+    color: #8134AF;
+}
+body {
+  color: #999999;
+  font-family: 'Roboto', sans-serif;
+}
