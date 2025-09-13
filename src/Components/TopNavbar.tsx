@@ -1,4 +1,3 @@
-
 const TopNavBar = () => {
   return (
     <div
@@ -32,7 +31,7 @@ const TopNavBar = () => {
       {/* Right: Profile picture */}
       <div>
         <img
-          src="src/Components/img.png"
+          src="/img.png"   // ✅ path from public/
           alt="Profile"
           className="h-10 w-10 rounded-full object-cover"
         />
@@ -42,4 +41,3 @@ const TopNavBar = () => {
 };
 
 export default TopNavBar;
-
